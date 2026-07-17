@@ -1,0 +1,475 @@
+/* ==========================================
+   NUESTRA HISTORIA
+   Genaro & Agus
+========================================== */
+
+:root{
+
+    --bordo:#5A1E2F;
+    --bordo-oscuro:#341018;
+    --dorado:#C8A66A;
+    --marfil:#F7F3EE;
+    --blanco:#ffffff;
+    --gris:#d8d8d8;
+
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    background:var(--marfil);
+
+    font-family:'Poppins',sans-serif;
+
+    overflow-x:hidden;
+
+}
+
+/* ===========================
+        INTRO
+=========================== */
+
+#intro{
+
+    position:fixed;
+
+    inset:0;
+
+    background:linear-gradient(180deg,var(--bordo),var(--bordo-oscuro));
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    z-index:9999;
+
+    transition:1.5s;
+
+}
+
+.intro-contenido{
+
+    text-align:center;
+
+    color:white;
+
+    width:90%;
+
+    max-width:700px;
+
+}
+
+.monograma{
+
+    font-size:2rem;
+
+    letter-spacing:10px;
+
+    color:var(--dorado);
+
+    margin-bottom:25px;
+
+}
+
+.intro h1,
+.intro-contenido h1{
+
+    font-family:'Cormorant Garamond',serif;
+
+    font-size:4rem;
+
+    font-weight:500;
+
+}
+
+.linea{
+
+    width:140px;
+
+    height:2px;
+
+    background:var(--dorado);
+
+    margin:30px auto;
+
+}
+
+.versiculo{
+
+    font-size:1.15rem;
+
+    line-height:2;
+
+    color:#ececec;
+
+}
+
+.intro-contenido span{
+
+    display:block;
+
+    margin-top:25px;
+
+    letter-spacing:3px;
+
+    color:var(--dorado);
+
+}
+
+/* ===========================
+        HERO
+=========================== */
+
+.hero{
+
+    position:relative;
+
+    height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    overflow:hidden;
+
+    background-image:
+radial-gradient(circle at top, rgba(255,255,255,.08), transparent 45%),
+linear-gradient(
+    rgba(52,16,24,.55),
+    rgba(52,16,24,.82)
+),
+url("assets/img/portada.jpg");
+
+    background-size:cover;
+
+    background-position:center;
+
+    animation:zoomHero 25s ease-in-out infinite alternate;
+
+}
+
+.overlay{
+
+    position:absolute;
+
+    inset:0;
+
+    background:rgba(0,0,0,.08);
+
+}
+
+.contenido{
+
+    position:relative;
+
+    z-index:5;
+
+    width:min(90%,750px);
+
+    text-align:center;
+
+    color:white;
+
+}
+
+.nombre{
+
+    font-family:'Cormorant Garamond',serif;
+
+    font-size:5.2rem;
+
+    font-weight:500;
+
+    margin-bottom:25px;
+
+    opacity:0;
+
+    animation:subir 1.2s forwards;
+
+    animation-delay:3.3s;
+
+    text-shadow:
+0 3px 12px rgba(0,0,0,.45),
+0 10px 30px rgba(0,0,0,.30);
+
+}
+
+.nombre span{
+
+    color:var(--dorado);
+
+}
+
+.mensaje{
+
+    font-size:1.2rem;
+
+    line-height:2;
+
+    color:#f3f3f3;
+
+    margin-bottom:35px;
+
+    opacity:0;
+
+    animation:subir 1.2s forwards;
+
+    animation-delay:3.8s;
+
+    max-width:650px;
+margin-left:auto;
+margin-right:auto;
+text-shadow:0 2px 8px rgba(0,0,0,.35);
+
+}
+
+.fecha{
+
+    letter-spacing:5px;
+
+    font-weight:400;
+
+    margin-bottom:40px;
+
+    opacity:0;
+
+    animation:subir 1.2s forwards;
+
+    animation-delay:4.3s;
+
+}
+
+.btn{
+
+    background:rgba(255,255,255,.12);
+
+    backdrop-filter:blur(12px);
+
+    border:1px solid rgba(255,255,255,.18);
+
+    color:white;
+
+    padding:18px 42px;
+
+    border-radius:50px;
+
+    cursor:pointer;
+
+    font-size:1rem;
+
+    transition:.35s;
+
+    opacity:0;
+
+    animation:subir 1.2s forwards, respirar 3s infinite;
+
+    animation-delay:4.8s,7s;
+
+    position:relative;
+overflow:hidden;
+
+}
+
+.btn:hover{
+
+    background:var(--dorado);
+
+    color:#222;
+
+    transform:translateY(-4px);
+
+}
+
+.musica{
+
+    display:block;
+
+    margin:25px auto;
+
+    background:none;
+
+    border:none;
+
+    color:white;
+
+    cursor:pointer;
+
+    opacity:.85;
+
+    transition:.3s;
+
+}
+
+.musica:hover{
+
+    color:var(--dorado);
+
+}
+
+.scroll{
+
+    margin-top:45px;
+
+    font-size:2.4rem;
+
+    color:rgba(255,255,255,.75);
+
+    animation:seta 2.5s ease-in-out infinite;
+
+}
+
+/* ===========================
+        ANIMACIONES
+=========================== */
+
+@keyframes subir{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(35px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+@keyframes respirar{
+
+    50%{
+
+        transform:scale(1.04);
+
+    }
+
+}
+
+@keyframes seta{
+
+    50%{
+
+        transform:translateY(12px);
+
+    }
+
+}
+
+@keyframes zoomHero{
+
+    from{
+
+        background-size:100%;
+
+    }
+
+    to{
+
+        background-size:108%;
+
+    }
+
+}
+
+/* ===========================
+      RESPONSIVE
+=========================== */
+
+@media(max-width:768px){
+
+    .nombre{
+
+        font-size:3.3rem;
+
+    }
+
+    .mensaje{
+
+        font-size:1rem;
+
+        line-height:1.8;
+
+    }
+
+    .intro-contenido h1{
+
+        font-size:2.8rem;
+
+    }
+
+    .versiculo{
+
+        font-size:1rem;
+
+    }
+
+    .btn::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:-150%;
+
+    width:70%;
+
+    height:100%;
+
+    background:linear-gradient(
+        120deg,
+        transparent,
+        rgba(255,255,255,.45),
+        transparent
+    );
+
+    transform:skewX(-25deg);
+
+    animation:brillo 5s infinite;
+
+}
+
+@keyframes brillo{
+
+    0%{
+
+        left:-150%;
+
+    }
+
+    45%{
+
+        left:160%;
+
+    }
+
+    100%{
+
+        left:160%;
+
+    }
+
+}
+
+}
