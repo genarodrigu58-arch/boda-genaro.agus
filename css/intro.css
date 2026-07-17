@@ -1,0 +1,111 @@
+/* ===========================
+            RESET
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:var(--marfil);
+    font-family:var(--texto);
+    overflow-x:hidden;
+}
+
+
+/* ===========================
+            INTRO
+=========================== */
+
+#intro{
+
+    position:fixed;
+    inset:0;
+
+    background:linear-gradient(
+        180deg,
+        var(--bordo),
+        var(--bordoOscuro)
+    );
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    z-index:9999;
+
+}
+
+.intro-box{
+
+    width:min(90%,700px);
+
+    text-align:center;
+
+    color:var(--blanco);
+
+}
+
+.intro-box h2{
+
+    font-size:2rem;
+
+    letter-spacing:12px;
+
+    color:var(--dorado);
+
+    margin-bottom:30px;
+
+    font-weight:400;
+
+}
+
+.intro-box h1{
+
+    font-family:var(--titulo);
+
+    font-size:4.5rem;
+
+    font-weight:500;
+
+}
+
+.linea{
+
+    width:150px;
+
+    height:2px;
+
+    background:var(--dorado);
+
+    margin:35px auto;
+
+}
+
+.intro-box p{
+
+    font-size:1.15rem;
+
+    line-height:2;
+
+    color:#efefef;
+
+}
+
+.intro-box span{
+
+    display:block;
+
+    margin-top:30px;
+
+    color:var(--dorado);
+
+    letter-spacing:4px;
+
+}

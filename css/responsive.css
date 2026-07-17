@@ -1,0 +1,119 @@
+@media (max-width:768px){
+
+    .hero{
+
+        padding:90px 20px 60px;
+
+    }
+
+    .hero-box h1{
+
+        font-size:3.4rem;
+
+    }
+
+    .foto{
+
+        width:190px;
+
+    }
+
+    .hero-box p{
+
+        font-size:1rem;
+
+        line-height:1.8;
+
+    }
+
+    .intro-box h1{
+
+        font-size:3rem;
+
+    }
+
+    .intro-box p{
+
+        font-size:1rem;
+
+    }
+
+        .datos-boda{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .boda-box > h2{
+
+        font-size:3rem;
+
+    }
+
+    .confirmacion-box h2,
+    .regalos-box h2{
+
+        font-size:2.7rem;
+
+    }
+
+    .datos-regalo p{
+
+        flex-direction:column;
+        gap:5px;
+
+    }
+
+    .footer-box blockquote{
+
+        font-size:2rem;
+
+    }
+
+    .nav-links{
+
+        display:none;
+
+    }
+
+    #navbar{
+
+        justify-content:center;
+
+    }
+
+        .galeria-grid{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+    .foto-galeria img{
+
+        height:260px;
+
+    }
+
+    .galeria-box h2{
+
+        font-size:3rem;
+
+    }
+
+    @media (max-width:480px){
+
+    .galeria-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .foto-galeria img{
+
+        height:360px;
+
+    }
+
+}
+
+}

@@ -1,0 +1,29 @@
+:root{
+
+    /* Colores */
+
+    --bordo:#5A1E2F;
+    --bordoOscuro:#341018;
+    --dorado:#C8A66A;
+    --marfil:#F7F3EE;
+    --blanco:#FFFFFF;
+    --gris:#D8D8D8;
+
+    /* Tipografías */
+
+    --titulo:'Cormorant Garamond', serif;
+    --texto:'Poppins', sans-serif;
+
+    /* Tamaños */
+
+    --ancho:1200px;
+
+    /* Sombras */
+
+    --sombra:0 20px 45px rgba(0,0,0,.28);
+
+    /* Transiciones */
+
+    --suave:.35s ease;
+
+}

@@ -1,0 +1,93 @@
+/* ===========================
+        ANIMACIONES
+=========================== */
+
+.foto{
+
+    animation:flotar 5s ease-in-out infinite;
+
+}
+
+.scroll{
+
+    animation:bajar 2s ease-in-out infinite;
+
+}
+
+#btnHistoria{
+
+    animation:respirar 3s ease-in-out infinite;
+
+}
+
+@keyframes flotar{
+
+    0%{
+
+        transform:translateY(0px);
+
+    }
+
+    50%{
+
+        transform:translateY(-8px);
+
+    }
+
+    100%{
+
+        transform:translateY(0px);
+
+    }
+
+}
+
+@keyframes bajar{
+
+    0%{
+
+        transform:translateY(0);
+
+        opacity:.5;
+
+    }
+
+    50%{
+
+        transform:translateY(10px);
+
+        opacity:1;
+
+    }
+
+    100%{
+
+        transform:translateY(0);
+
+        opacity:.5;
+
+    }
+
+}
+
+@keyframes respirar{
+
+    0%{
+
+        transform:scale(1);
+
+    }
+
+    50%{
+
+        transform:scale(1.03);
+
+    }
+
+    100%{
+
+        transform:scale(1);
+
+    }
+
+}

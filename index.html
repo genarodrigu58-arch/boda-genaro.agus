@@ -2,39 +2,64 @@
 <html lang="es">
 
 <head>
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Nuestra Historia | Genaro & Agus</title>
+    <title>Nuestra Historia | Gena & Agus</title>
 
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="css/style.css">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js"></script>
+
 </head>
 
 <body>
 
+    <nav id="navbar">
+
+    <div class="nav-logo">
+        G ♥ A
+    </div>
+
+    <div class="nav-links">
+
+        <a href="#">Inicio</a>
+
+        <a href="#historia">Historia</a>
+
+        <a href="#propuesta">Propuesta</a>
+
+        <a href="#boda">Boda</a>
+
+        <a href="#confirmacion">Confirmar</a>
+
+    </div>
+
+</nav>
+
     <!-- INTRO -->
 
-    <div id="intro">
+    <section id="intro">
 
-        <div class="intro-contenido">
+        <div class="intro-box">
 
-            <div class="monograma">
-                G ✝ A
-            </div>
+            <h2>G ♥ A</h2>
 
             <h1>Nuestra Historia</h1>
 
             <div class="linea"></div>
 
-            <p class="versiculo">
+            <p>
 
-                "Todo tiene su tiempo,
-                y todo lo que se quiere
+                "Todo tiene su tiempo, y todo lo que se quiere
                 debajo del cielo tiene su hora."
 
             </p>
@@ -43,51 +68,56 @@
 
         </div>
 
-    </div>
+    </section>
 
-    <!-- PORTADA -->
+    <!-- HERO -->
 
     <section class="hero">
 
-        <div class="overlay"></div>
+        <div class="hero-box">
 
-        <div class="contenido">
-
-            <h2 class="nombre">
-                Genaro
+            <h1>
+                Gena
                 <span>&</span>
                 Agus
-            </h2>
+            </h1>
 
-            <p class="mensaje">
+            <div class="foto">
 
-                Con la bendición de Dios,<br>
+                <img src="assets/img/portada.jpg" alt="Genaro y Agus">
 
-                queremos invitarte a compartir<br>
+            </div>
 
-                el día más importante<br>
+            <p>
 
+                Con la bendición de Dios,
+                queremos invitarte a compartir
+                el día más importante
                 de nuestras vidas.
 
             </p>
 
-            <h3 class="fecha">
+            <h3>
 
                 13 • FEBRERO • 2027
 
             </h3>
 
-            <button class="btn">
+            <a href="#historia" id="btnHistoria">
 
-                Descubrir nuestra historia
+    Descubrir nuestra historia
 
-            </button>
+</a>
 
             <button class="musica">
 
                 ♫ Ambientación
 
             </button>
+
+            <audio id="audioBoda" loop>
+    <source src="assets/audio/musica.mp3" type="audio/mpeg">
+</audio>
 
             <div class="scroll">
 
@@ -99,7 +129,360 @@
 
     </section>
 
-    <script src="script.js"></script>
+  <section id="historia">
+
+    <div class="historia-box">
+
+        <span class="capitulo">CAPÍTULO I</span>
+
+        <h2>Cómo Dios escribió nuestra historia</h2>
+
+        <div class="momento reveal">
+
+            <h3>⛪ Herederos de la Promesa</h3>
+
+            <p>
+                Todo comenzó cuando nuestros caminos se cruzaron
+                en Herederos de la Promesa. En ese momento ninguno
+                imaginaba lo que Dios estaba preparando.
+            </p>
+
+        </div>
+
+        <div class="momento reveal">
+
+            <h3>🎹 La alabanza</h3>
+
+            <p>
+                Compartir el servicio y el piano nos permitió
+                conocernos más y descubrir el corazón del otro.
+            </p>
+
+        </div>
+
+        <div class="momento reveal">
+
+            <h3>☕ Los mates</h3>
+
+            <p>
+                Las charlas se hicieron cada vez más largas.
+                Sin buscarlo, nació una amistad que lentamente
+                se transformó en amor.
+            </p>
+
+        </div>
+
+        <div class="momento reveal">
+
+            <h3>💍 Nuestro "Sí"</h3>
+
+            <p>
+                Después de crecer juntos y recibir el consejo
+                de nuestros padres espirituales, decidimos
+                comenzar una historia que hoy nos lleva
+                al altar.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<section id="propuesta">
+
+    <div class="propuesta-box reveal">
+
+        <span>CAPÍTULO II</span>
+
+        <h2>Ella dijo que sí.</h2>
+
+        <img src="assets/img/propuesta.jpeg" alt="Anillo de compromiso">
+
+        <p>
+            Un instante...<br>
+            Un “sí”...<br>
+            Y una promesa para toda la vida.
+        </p>
+
+    </div>
+
+</section>
+
+<section id="galeria">
+
+    <div class="galeria-box">
+
+        <span>NUESTRA HISTORIA</span>
+
+        <h2>Momentos que atesoramos</h2>
+
+        <p>
+            Cada fotografía guarda un recuerdo, una aventura y una parte de nuestro camino juntos.
+        </p>
+
+        <div class="galeria-grid">
+
+    <div class="foto-galeria">
+        <img src="assets/img/galeria/foto1.jpg" alt="Foto 1" loading="lazy">
+    </div>
+
+    <div class="foto-galeria">
+        <img src="assets/img/galeria/foto2.jpg" alt="Foto 2" loading="lazy">
+    </div>
+
+    <div class="foto-galeria">
+        <img src="assets/img/galeria/foto3.jpg" alt="Foto 3" loading="lazy">
+    </div>
+
+    <div class="foto-galeria">
+        <img src="assets/img/galeria/foto4.jpg" alt="Foto 4" loading="lazy">
+    </div>
+
+    <div class="foto-galeria">
+        <img src="assets/img/galeria/foto5.jpg" alt="Foto 5" loading="lazy">
+    </div>
+
+    <div class="foto-galeria">
+        <img src="assets/img/galeria/foto6.jpg" alt="Foto 6" loading="lazy">
+    </div>
+
+    <div class="foto-galeria">
+    <img src="assets/img/galeria/foto7.jpg" alt="Foto 7" loading="lazy">
+</div>
+
+<div class="foto-galeria">
+    <img src="assets/img/galeria/foto8.jpg" alt="Foto 8" loading="lazy">
+</div>
+
+<div class="foto-galeria">
+    <img src="assets/img/galeria/foto9.jpg" alt="Foto 9" loading="lazy">
+</div>
+
+<div class="foto-galeria">
+    <img src="assets/img/galeria/foto10.jpg" alt="Foto 10" loading="lazy">
+</div>
+
+</div>
+
+</section>
+
+<div class="separador"></div>
+
+<section id="boda">
+    
+    <div class="boda-box reveal">
+
+        <span>CAPÍTULO III</span>
+
+        <h2>Nuestro gran día</h2>
+
+        <div class="contador">
+
+    <div class="tiempo">
+
+        <span id="dias">000</span>
+
+        <small>Días</small>
+
+    </div>
+
+    <div class="tiempo">
+
+        <span id="horas">00</span>
+
+        <small>Horas</small>
+
+    </div>
+
+    <div class="tiempo">
+
+        <span id="minutos">00</span>
+
+        <small>Minutos</small>
+
+    </div>
+
+    <div class="tiempo">
+
+        <span id="segundos">00</span>
+
+        <small>Segundos</small>
+
+    </div>
+
+</div>
+
+        <div class="datos-boda">
+
+            <div class="dato">
+                <h3>Fecha</h3>
+                <p>13 de febrero de 2027</p>
+            </div>
+
+            <div class="dato">
+                <h3>Ceremonia</h3>
+                <p>Horario a confirmar</p>
+            </div>
+
+            <div class="dato">
+                <h3>Recepción</h3>
+                <p>Horario a confirmar</p>
+            </div>
+
+            <div class="dato">
+                <h3>Lugar</h3>
+                <p>Club de Caza Salon de Eventos ( Fer Peyran )</p>
+            </div>
+
+        </div>
+
+        <div class="ubicacion reveal">
+
+    <span>UBICACIÓN</span>
+
+    <h3>Club de Caza Salon de Eventos ( Fer Peyran )</h3>
+
+    <p>Santa Rosa, La Pampa</p>
+
+    <a
+        href="https://maps.app.goo.gl/wsJTzzHhtkLuFydx5"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn-mapa"
+    >
+        📍 Cómo llegar
+    </a>
+
+    </div>
+
+</section>
+   
+<section id="confirmacion" class="reveal">
+
+    <div class="confirmacion-box">
+
+        <span>CONFIRMACIÓN</span>
+
+        <h2>Nos haría muy felices contar con tu presencia</h2>
+
+        <p>
+            Para ayudarnos con la organización,
+            te pedimos que confirmes tu asistencia
+            completando el siguiente formulario.
+        </p>
+
+        <a
+            href="https://forms.gle/TqNGBfB3uagYBg2DA"
+            class="btn-confirmar"
+            target="_blank"
+            rel="noopener noreferrer"
+        >
+            Confirmar asistencia
+        </a>
+
+    </div>
+
+</section>
+
+
+<section id="regalos" class="reveal">
+
+    <div class="regalos-box">
+
+        <span>REGALOS</span>
+
+        <h2>El mejor regalo será compartir este día con vos</h2>
+
+        <p>
+            Si además deseás acompañarnos con un presente
+            para comenzar esta nueva etapa, podés hacerlo
+            mediante los siguientes datos.
+        </p>
+
+        <div class="datos-regalo">
+
+            <p>
+                <strong>Alias</strong>
+                <span>livegod2026</span>
+            </p>
+
+            <p>
+                <strong>Titular</strong>
+                <span>Rodriguez Genaro Isamel</span>
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<footer>
+
+    <div class="footer-box">
+
+        <span class="footer-monograma">G ✝ A</span>
+
+        <blockquote>
+            “El amor nunca deja de ser.”
+        </blockquote>
+
+        <p>1 Corintios 13:8</p>
+
+        <h2>Gena & Agus</h2>
+
+        <small>13 de febrero de 2027</small>
+
+    </div>
+
+</footer>
+
+<script src="script.js"></script>
+
+<div class="visor-galeria"
+     id="visorGaleria"
+     aria-hidden="true">
+
+    <button
+        class="visor-cerrar"
+        id="cerrarVisor"
+        type="button"
+        aria-label="Cerrar fotografía">
+        ×
+    </button>
+
+    <button
+        class="visor-flecha visor-anterior"
+        id="fotoAnterior"
+        type="button"
+        aria-label="Fotografía anterior">
+        &#10094;
+    </button>
+
+    <div class="visor-contenido">
+
+        <img
+            id="imagenVisor"
+            src=""
+            alt=""
+        >
+
+        <p id="contadorVisor"></p>
+
+    </div>
+
+    <button
+        class="visor-flecha visor-siguiente"
+        id="fotoSiguiente"
+        type="button"
+        aria-label="Fotografía siguiente">
+        &#10095;
+    </button>
+
+</div>
 
 </body>
 
