@@ -1511,3 +1511,37 @@ transform:translateY(35px);
     margin:30px 0 0;
 
 }
+
+.btn-lista-regalos{
+
+    display:inline-block;
+
+    margin-top:22px;
+
+    padding:14px 28px;
+
+    background:var(--bordo);
+
+    color:white;
+
+    text-decoration:none;
+
+    border-radius:40px;
+
+    font-weight:600;
+
+    letter-spacing:.5px;
+
+    transition:.3s ease;
+
+}
+
+.btn-lista-regalos:hover{
+
+    background:var(--dorado);
+
+    color:var(--bordo);
+
+    transform:translateY(-3px);
+
+}
