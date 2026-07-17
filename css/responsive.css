@@ -38,7 +38,7 @@
 
     }
 
-        .datos-boda{
+    .datos-boda{
 
         grid-template-columns:1fr;
 
@@ -60,6 +60,7 @@
     .datos-regalo p{
 
         flex-direction:column;
+
         gap:5px;
 
     }
@@ -82,7 +83,7 @@
 
     }
 
-        .galeria-grid{
+    .galeria-grid{
 
         grid-template-columns:repeat(2,1fr);
 
@@ -100,7 +101,45 @@
 
     }
 
-    @media (max-width:480px){
+}
+
+@media (max-width:700px){
+
+    .dresscode{
+
+        padding:85px 20px;
+
+    }
+
+    .dresscode-box h2{
+
+        font-size:3rem;
+
+    }
+
+    .dresscode-opciones{
+
+        grid-template-columns:1fr;
+
+        gap:18px;
+
+    }
+
+    .dresscode-card{
+
+        padding:28px 20px;
+
+    }
+
+    .dresscode-aviso{
+
+        padding:22px 20px;
+
+    }
+
+}
+
+@media (max-width:480px){
 
     .galeria-grid{
 
@@ -113,7 +152,5 @@
         height:360px;
 
     }
-
-}
 
 }

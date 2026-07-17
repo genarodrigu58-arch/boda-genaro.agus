@@ -1297,3 +1297,217 @@ transform:translateY(35px);
     opacity:1;
     transform:translateY(0);
 }
+
+/* ===========================
+        DRESS CODE
+=========================== */
+
+.dresscode{
+
+    background:var(--marfil);
+
+    padding:110px 25px;
+
+    text-align:center;
+
+}
+
+.dresscode-box{
+
+    max-width:900px;
+
+    margin:auto;
+
+}
+
+.dresscode-box > span{
+
+    color:var(--dorado);
+
+    font-size:.85rem;
+
+    font-weight:600;
+
+    letter-spacing:5px;
+
+}
+
+.dresscode-icono{
+
+    color:var(--dorado);
+
+    font-size:1.8rem;
+
+    margin:18px 0 8px;
+
+}
+
+.dresscode-box h2{
+
+    font-family:var(--titulo);
+
+    color:var(--bordo);
+
+    font-size:3.8rem;
+
+    margin:0 0 20px;
+
+}
+
+.dresscode-intro{
+
+    max-width:620px;
+
+    margin:0 auto 45px;
+
+    color:#5f5a57;
+
+    line-height:1.8;
+
+    font-size:1rem;
+
+}
+
+.dresscode-opciones{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:25px;
+
+    max-width:720px;
+
+    margin:0 auto 35px;
+
+}
+
+.dresscode-card{
+
+    background:#fff;
+
+    padding:35px 25px;
+
+    border-radius:22px;
+
+    border:1px solid rgba(200,166,106,.45);
+
+    box-shadow:0 16px 40px rgba(90,30,47,.10);
+
+    transition:
+        transform .4s ease,
+        box-shadow .4s ease;
+
+}
+
+.dresscode-card:hover{
+
+    transform:translateY(-6px);
+
+    box-shadow:0 22px 48px rgba(90,30,47,.16);
+
+}
+
+.dresscode-card-icono{
+
+    font-size:2.2rem;
+
+    margin-bottom:12px;
+
+}
+
+.dresscode-card h3{
+
+    color:var(--bordo);
+
+    font-family:var(--titulo);
+
+    font-size:1.8rem;
+
+    margin:0 0 10px;
+
+}
+
+.dresscode-card p{
+
+    margin:0;
+
+    color:#555;
+
+    line-height:1.6;
+
+}
+
+.dresscode-aviso{
+
+    max-width:720px;
+
+    margin:auto;
+
+    display:flex;
+
+    align-items:flex-start;
+
+    gap:18px;
+
+    text-align:left;
+
+    background:rgba(200,166,106,.12);
+
+    border:1px solid rgba(200,166,106,.45);
+
+    border-left:4px solid var(--dorado);
+
+    border-radius:16px;
+
+    padding:24px 28px;
+
+}
+
+.dresscode-aviso-icono{
+
+    font-size:1.5rem;
+
+    line-height:1;
+
+}
+
+.dresscode-aviso p{
+
+    margin:0;
+
+    color:#514a47;
+
+    line-height:1.7;
+
+}
+
+.dresscode-aviso strong{
+
+    display:block;
+
+    color:var(--bordo);
+
+    font-size:1.05rem;
+
+    margin-bottom:5px;
+
+}
+
+.dresscode-aviso b{
+
+    color:var(--bordo);
+
+}
+
+.dresscode-gracias{
+
+    color:var(--bordo);
+
+    font-family:var(--titulo);
+
+    font-size:1.5rem;
+
+    margin:30px 0 0;
+
+}
